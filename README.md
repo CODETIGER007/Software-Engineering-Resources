@@ -1,2 +1,1 @@
-# Software-Engineering-Resources!!
-....
+Welcome to Software Engineering Resources! 
